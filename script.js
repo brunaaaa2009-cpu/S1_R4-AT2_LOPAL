@@ -1,16 +1,14 @@
-let numero = Number (prompt("Digite um número inteiro"));
+let valorCompra = Number(prompt("Qual foi o valor da sua compra?"));
+let valorFinal = valorCompra*0.02
+let valorDesconto = valorCompra - valorFinal
 
-
-if (isNaN(numero)) {
-    alert ("Você não digitou um número"); 
+if (isNaN(valorCompra)) {
+    alert ("Você não digitou um número");
 } else {
-    if (numero % 2 == 0){
-        alert ("O número é par");
+
+    if(valorCompra >= 150){
+        alert (`O valor com desconto de 2% é ${valorDesconto}`);
     } else {
-        alert ("O número é impar");
-
-    }  
+        alert (`o valor da compra é ${valorCompra}`);
+    }
 }
-
-
-//gyftdgsadafes\dE
