@@ -1,5 +1,6 @@
 let numero = Number (prompt("Digite um número inteiro"));
 
+
 if (isNaN(numero)) {
     alert ("Você não digitou um número"); 
 } else {
@@ -10,3 +11,6 @@ if (isNaN(numero)) {
 
     }  
 }
+
+
+//gyftdgsadafes\dE
