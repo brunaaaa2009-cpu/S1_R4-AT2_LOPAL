@@ -1,7 +1,12 @@
 let numero = Number (prompt("Digite um número inteiro"));
 
-if (isNaN(numero) % 2 == 0) {
-    alert ("O número é par"); 
+if (isNaN(numero)) {
+    alert ("Você não digitou um número"); 
 } else {
-    alert ("O número é impar");
+    if (numero % 2 == 0){
+        alert ("O número é par");
+    } else {
+        alert ("O número é impar");
+
+    }  
 }
