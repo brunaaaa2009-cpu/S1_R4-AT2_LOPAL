@@ -1,5 +1,8 @@
 let numero = Number (prompt("Digite um número inteiro"));
 
+// isNaN declara falso se for um número
+// let declara uma variável
+
 if (isNaN(numero)) {
     alert ("Você não digitou um número"); 
 } else {
